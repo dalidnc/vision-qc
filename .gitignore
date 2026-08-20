@@ -1,0 +1,20 @@
+# Veri seti: repoya asla girmez (4.9 GB, yeniden indirilebilir)
+data/
+
+# Sanal ortam
+.venv/
+venv/
+
+# Python calisma artiklari
+__pycache__/
+*.pyc
+
+# Ileride: model agirliklari ve egitim ciktilari
+*.pth
+outputs/
+runs/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
